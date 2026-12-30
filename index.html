@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satarkly — Smart Scam &amp; UPI Shield (100% On-Device Privacy)</title>
+  <meta name="description" content="Satarkly helps Indian users detect fake .APK traps, smishing messages, suspicious QR codes, and duplicate UTR receipts 100% offline on their Android phone. Zero private data uploaded." />
+  <meta name="keywords" content="Satarkly, scam shield India, APK scam detector, UPI fraud protection, fake SMS checker, cyber safety India, 1930 cyber helpline, Chakshu sancharsaathi" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://shab98446-tech.github.io/satarkly/" />
+  <meta property="og:title" content="Satarkly — Smart Scam & UPI Shield" />
+  <meta property="og:description" content="100% on-device scam, fake APK, and QR/UPI checker for Android. Keep your messages private and spot threats before clicking." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shab98446-tech.github.io/satarkly/" />
+  <meta name="theme-color" content="#08131d" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Satarkly",
+    "operatingSystem": "Android 8.0+",
+    "applicationCategory": "SecurityApplication",
+    "description": "100% on-device Android scam, fake APK, smishing, and QR/UPI fraud shield for India with 1-tap 1930 and Chakshu reporting helpers.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "url": "https://shab98446-tech.github.io/satarkly/"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #07111a;
+      --bg-2: #0d1c29;
+      --card: rgba(15, 31, 46, 0.92);
+      --border: rgba(45, 212, 160, 0.22);
+      --emerald: #10d88b;
+      --emerald-dim: #0a9f66;
+      --gold: #f6c453;
+      --danger: #ff5b5b;
+      --text: #edf6f9;
+      --muted: #9eb4c4;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background:
+        radial-gradient(circle at 15% 0%, rgba(16, 216, 139, 0.14), transparent 36%),
+        radial-gradient(circle at 85% 10%, rgba(20, 120, 210, 0.16), transparent 40%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 980px; margin: 0 auto; padding: 0 18px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(7, 17, 26, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: 0.2px; }
+    .brand-icon {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, #10d88b, #087a5b);
+      display: grid; place-items: center; font-size: 18px;
+      box-shadow: 0 0 18px rgba(16, 216, 139, 0.35);
+    }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .lang-btn {
+      background: rgba(255,255,255,0.06); color: var(--text);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 12px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    }
+    .hero { padding: 54px 0 36px; text-align: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(16, 216, 139, 0.12);
+      border: 1px solid rgba(16, 216, 139, 0.35);
+      color: var(--emerald); font-size: 0.82rem; font-weight: 700;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      line-height: 1.15; font-weight: 800; margin-bottom: 16px;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #10d88b, #6bf5c1, #f6c453);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p {
+      max-width: 680px; margin: 0 auto 28px;
+      font-size: 1.04rem; color: var(--muted);
+    }
+    .cta-row {
+      display: flex; flex-wrap: wrap; gap: 12px;
+      justify-content: center; margin-bottom: 26px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 12px; font-weight: 700; font-size: 0.96rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: linear-gradient(135deg, #10d88b, #08a368);
+      color: #03150e; box-shadow: 0 10px 26px rgba(16, 216, 139, 0.25);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.06); color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+    .trust-strip {
+      display: flex; flex-wrap: wrap; gap: 14px; justify-content: center;
+      font-size: 0.85rem; color: #c7dae7;
+    }
+    .trust-strip span {
+      padding: 6px 12px; border-radius: 8px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+    }
+    section { padding: 38px 0; }
+    .section-title {
+      font-size: 1.55rem; font-weight: 800; text-align: center; margin-bottom: 8px;
+    }
+    .section-sub {
+      text-align: center; color: var(--muted); font-size: 0.95rem;
+      max-width: 620px; margin: 0 auto 24px;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px;
+    }
+    .card .icon {
+      font-size: 1.6rem; margin-bottom: 10px; display: inline-block;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; font-weight: 700; }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+    .alert-box {
+      background: linear-gradient(135deg, rgba(255, 91, 91, 0.12), rgba(246, 196, 83, 0.08));
+      border: 1px solid rgba(255, 91, 91, 0.35);
+      border-radius: var(--radius); padding: 22px; margin-top: 8px;
+    }
+    .alert-box h3 { color: #ffd4d4; margin-bottom: 8px; font-size: 1.12rem; }
+    .alert-box p { color: #e2ecf3; font-size: 0.94rem; margin-bottom: 14px; }
+    .helpline-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .badge-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 14px; border-radius: 10px; font-weight: 700; font-size: 0.88rem;
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
+    }
+    .badge-link.warn { background: rgba(246, 196, 83, 0.18); border-color: rgba(246, 196, 83, 0.5); color: #ffe39a; }
+    .faq-item {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; padding: 16px 18px; margin-bottom: 10px;
+    }
+    .faq-item h4 { font-size: 0.98rem; margin-bottom: 6px; color: #eaf7f2; }
+    .faq-item p { font-size: 0.9rem; color: var(--muted); }
+    .notice {
+      font-size: 0.84rem; color: #b7ccd9;
+      background: rgba(255,255,255,0.04); border: 1px dashed rgba(255,255,255,0.18);
+      border-radius: 12px; padding: 12px 14px; margin-top: 14px; text-align: center;
+    }
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 26px 0 36px; margin-top: 18px; text-align: center;
+      font-size: 0.86rem; color: var(--muted);
+    }
+    footer a { color: var(--emerald); text-decoration: underline; }
+    @media (max-width: 600px) {
+      .hero { padding: 40px 0 26px; }
+      .cta-row { flex-direction: column; }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-icon">🛡️</div>
+        <span>Satarkly</span>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" type="button" onclick="toggleLang()">EN | हिंदी</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill" data-en="100% On-Device Privacy • Android 8.0+" data-hi="100% फ़ोन पर ऑफ़लाइन सुरक्षा • Android 8.0+">
+        100% फ़ोन पर ऑफ़लाइन सुरक्षा • Android 8.0+
+      </div>
+      <h1>
+        <span data-en="Stop Fake" data-hi="नकली">नकली</span>
+        <span class="gradient-text">.APK &amp; UPI Scams</span>
+        <span data-en="Before You Tap" data-hi="खोलने से पहले ही रोकें">खोलने से पहले ही रोकें</span>
+      </h1>
+      <p data-en="Satarkly scans suspicious SMS, WhatsApp/Telegram messages, fake .APK traps, remote-access apps, QR codes, and duplicate UTR numbers directly on your phone. Your private messages never leave your device."
+         data-hi="Satarkly आपके फ़ोन पर ही संदिग्ध SMS, WhatsApp/Telegram मैसेज, नकली .APK फ़ाइल, रिमोट-एक्सेस ऐप और QR/UPI स्कैम की ऑफ़लाइन जाँच करता है। आपके निजी मैसेज कभी किसी सर्वर पर नहीं जाते।">
+        Satarkly आपके फ़ोन पर ही संदिग्ध SMS, WhatsApp/Telegram मैसेज, नकली .APK फ़ाइल, रिमोट-एक्सेस ऐप और QR/UPI स्कैम की ऑफ़लाइन जाँच करता है। आपके निजी मैसेज कभी किसी सर्वर पर नहीं जाते।
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/shab98446-tech/satarkly/releases/latest/download/Satarkly.apk" data-en="⬇ Download Satarkly APK (v12)" data-hi="⬇ Satarkly APK डाउनलोड करें (v12)">⬇ Satarkly APK डाउनलोड करें (v12)</a>
+        <a class="btn btn-secondary" href="#download-guide" data-en="How to Install Safely" data-hi="सुरक्षित इंस्टॉल कैसे करें">सुरक्षित इंस्टॉल कैसे करें</a>
+      </div>
+      <div class="trust-strip">
+        <span data-en="✓ Zero message upload" data-hi="✓ कोई मैसेज अपलोड नहीं">✓ कोई मैसेज अपलोड नहीं</span>
+        <span data-en="✓ Hindi &amp; English alerts" data-hi="✓ हिंदी और अंग्रेज़ी अलर्ट">✓ हिंदी और अंग्रेज़ी अलर्ट</span>
+        <span data-en="✓ 1-Tap 1930 &amp; Chakshu helper" data-hi="✓ 1-टैप 1930 व Chakshu मदद">✓ 1-टैप 1930 व Chakshu मदद</span>
+      </div>
+      <div class="notice" data-en="Official Release Note: Satarkly is currently in early release testing (v12) and is not yet listed on Google Play Store. Always verify any file you install and report cyber fraud only on official government portals."
+           data-hi="सूचना: Satarkly अभी अर्ली रिलीज़ (v12) में है और अभी Google Play Store पर उपलब्ध नहीं है। किसी भी फ़ाइल को इंस्टॉल करने से पहले जाँच लें और साइबर ठगी की शिकायत सिर्फ़ सरकारी पोर्टल पर करें।">
+        सूचना: Satarkly अभी अर्ली रिलीज़ (v12) में है और अभी Google Play Store पर उपलब्ध नहीं है। किसी भी फ़ाइल को इंस्टॉल करने से पहले जाँच लें और साइबर ठगी की शिकायत सिर्फ़ सरकारी पोर्टल पर करें।
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title" data-en="Key Protection Features" data-hi="Satarkly के मुख्य सुरक्षा फीचर्स">Satarkly के मुख्य सुरक्षा फीचर्स</h2>
+      <p class="section-sub" data-en="Built for real Indian cyber fraud patterns including fake greeting APKs, KYC expiry SMS, digital arrest threats, and UPI payment traps."
+         data-hi="नकली बधाई APK, KYC एक्सपायरी SMS, डिजिटल अरेस्ट धमकी और UPI फ्रॉड से बचने के लिए ख़ास भारत के लिए बनाया गया।">
+        नकली बधाई APK, KYC एक्सपायरी SMS, डिजिटल अरेस्ट धमकी और UPI फ्रॉड से बचने के लिए ख़ास भारत के लिए बनाया गया।
+      </p>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">🚨</div>
+          <h3 data-en="Live SMS &amp; WhatsApp Shield" data-hi="लाइव SMS और WhatsApp शील्ड">लाइव SMS और WhatsApp शील्ड</h3>
+          <p data-en="Detects fake KYC links, APK lures, lottery/job scams, and urgency pressure messages locally on your phone with instant risk scores."
+             data-hi="नकली KYC लिंक, APK लालच, लॉटरी/जॉब स्कैम और धमकी वाले मैसेज को फ़ोन पर ही पहचानकर तुरंत रिस्क स्कोर दिखाता है।">
+            नकली KYC लिंक, APK लालच, लॉटरी/जॉब स्कैम और धमकी वाले मैसेज को फ़ोन पर ही पहचानकर तुरंत रिस्क स्कोर दिखाता है।
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon">🫧</div>
+          <h3 data-en="Floating Popup &amp; Hindi Voice Alert" data-hi="फ्लोटिंग पॉपअप व हिंदी वॉइस अलर्ट">फ्लोटिंग पॉपअप व हिंदी वॉइस अलर्ट</h3>
+          <p data-en="Shows a clear on-screen bubble warning and speaks a Hindi or English voice alert when a high-risk message arrives."
+             data-hi="ख़तरनाक मैसेज आते ही स्क्रीन पर तुरंत चेतावनी पॉपअप और हिंदी/अंग्रेज़ी में बोलकर अलर्ट देता है।">
+            ख़तरनाक मैसेज आते ही स्क्रीन पर तुरंत चेतावनी पॉपअप और हिंदी/अंग्रेज़ी में बोलकर अलर्ट देता है।
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon">📱</div>
+          <h3 data-en="Fake APK &amp; Remote-Access Check" data-hi="नकली APK व रिमोट-एक्सेस चेक">नकली APK व रिमोट-एक्सेस चेक</h3>
+          <p data-en="Checks whether risky screen-sharing apps like AnyDesk, TeamViewer, RustDesk, or AirDroid are present on your device."
+             data-hi="फ़ोन में AnyDesk, TeamViewer, RustDesk या AirDroid जैसे रिस्क वाले स्क्रीन-शेयरिंग ऐप्स की तुरंत जाँच करता है।">
+            फ़ोन में AnyDesk, TeamViewer, RustDesk या AirDroid जैसे रिस्क वाले स्क्रीन-शेयरिंग ऐप्स की तुरंत जाँच करता है।
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon">🔍</div>
+          <h3 data-en="Safe QR &amp; UPI X-Ray" data-hi="सेफ़ QR और UPI एक्स-रे">सेफ़ QR और UPI एक्स-रे</h3>
+          <p data-en="Inspects UPI QR codes and payment screenshots offline before you pay, helping spot fake 'receive money' traps and hidden amounts."
+             data-hi="पेमेंट करने से पहले QR कोड और स्क्रीनशॉट की ऑफ़लाइन जाँच करके नकली 'पैसे रिसीव' ट्रैप से बचाता है।">
+            पेमेंट करने से पहले QR कोड और स्क्रीनशॉट की ऑफ़लाइन जाँच करके नकली 'पैसे रिसीव' ट्रैप से बचाता है।
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon">🧾</div>
+          <h3 data-en="Duplicate UTR Guard" data-hi="डुप्लिकेट UTR गार्ड">डुप्लिकेट UTR गार्ड</h3>
+          <p data-en="Built for shopkeepers and online sellers to save 12-digit UTR/Ref numbers locally and catch repeated fake payment screenshots."
+             data-hi="दुकानदारों और ऑनलाइन सेलर्स के लिए—12-अंक के UTR नंबर सेव करके दोबारा भेजे गए नकली स्क्रीनशॉट पकड़ता है।">
+            दुकानदारों और ऑनलाइन सेलर्स के लिए—12-अंक के UTR नंबर सेव करके दोबारा भेजे गए नकली स्क्रीनशॉट पकड़ता है।
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon">🎮</div>
+          <h3 data-en="Scam Quiz &amp; Family Guardian SOS" data-hi="स्कैम क्विज़ व फ़ैमिली SOS">स्कैम क्विज़ व फ़ैमिली SOS</h3>
+          <p data-en="Practice spotting tricks with a quick daily quiz and send a 1-tap WhatsApp warning to a trusted family member when a high-risk alert triggers."
+             data-hi="मज़ेदार क्विज़ से स्कैम पहचानना सीखें और बड़ा ख़तरा आने पर 1-टैप में परिवार के सदस्य को अलर्ट भेजें।">
+            मज़ेदार क्विज़ से स्कैम पहचानना सीखें और बड़ा ख़तरा आने पर 1-टैप में परिवार के सदस्य को अलर्ट भेजें।
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="alert-box">
+        <h3 data-en="Got Scammed or Received a Fake .APK? Act Within 60 Minutes" data-hi="ठगी हो गई या संदिग्ध .APK मिला? पहले 60 मिनट सबसे ज़रूरी हैं">ठगी हो गई या संदिग्ध .APK मिला? पहले 60 मिनट सबसे ज़रूरी हैं</h3>
+        <p data-en="Satarkly does not silently file government complaints on your behalf. Always report directly through official Government of India cyber safety portals:"
+           data-hi="Satarkly आपकी तरफ़ से चुपचाप कोई सरकारी शिकायत नहीं भेजता। शिकायत हमेशा सीधे भारत सरकार के आधिकारिक पोर्टल पर करें:">
+          Satarkly आपकी तरफ़ से चुपचाप कोई सरकारी शिकायत नहीं भेजता। शिकायत हमेशा सीधे भारत सरकार के आधिकारिक पोर्टल पर करें:
+        </p>
+        <div class="helpline-row">
+          <a class="badge-link warn" href="tel:1930">📞 Call 1930 Cyber Helpline</a>
+          <a class="badge-link" href="https://cybercrime.gov.in" target="_blank" rel="noopener">🌐 cybercrime.gov.in</a>
+          <a class="badge-link" href="https://sancharsaathi.gov.in/sfc/" target="_blank" rel="noopener">🚩 Chakshu (sancharsaathi.gov.in)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="download-guide">
+      <h2 class="section-title" data-en="How to Download &amp; Install Safely" data-hi="Satarkly कैसे डाउनलोड और इंस्टॉल करें">Satarkly कैसे डाउनलोड और इंस्टॉल करें</h2>
+      <p class="section-sub" data-en="Android 8.0 or above • Free early release (v12) • 100% on-device scanning" data-hi="Android 8.0 या ऊपर • फ्री अर्ली रिलीज़ (v12) • 100% फ़ोन पर ऑफ़लाइन स्कैन">Android 8.0 या ऊपर • फ्री अर्ली रिलीज़ (v12) • 100% फ़ोन पर ऑफ़लाइन स्कैन</p>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">1️⃣</div>
+          <h3 data-en="Download Official APK" data-hi="सिर्फ़ यहाँ से APK डाउनलोड करें">सिर्फ़ यहाँ से APK डाउनलोड करें</h3>
+          <p data-en="Tap the green Download button above to get the latest Satarkly.apk directly from the official project release."
+             data-hi="ऊपर दिए गए हरे डाउनलोड बटन पर टैप करके ऑफ़िशियल Satarkly.apk फ़ाइल डाउनलोड करें।">ऊपर दिए गए हरे डाउनलोड बटन पर टैप करके ऑफ़िशियल Satarkly.apk फ़ाइल डाउनलोड करें।</p>
+        </article>
+        <article class="card">
+          <div class="icon">2️⃣</div>
+          <h3 data-en="Allow Browser Install" data-hi="ब्राउज़र इंस्टॉल अनुमति दें">ब्राउज़र इंस्टॉल अनुमति दें</h3>
+          <p data-en="Open the downloaded file and allow 'Install unknown apps' only for your browser to complete installation."
+             data-hi="फ़ाइल खोलें और इंस्टॉल पूरा करने के लिए सिर्फ़ अपने ब्राउज़र को इंस्टॉल की अनुमति दें।">फ़ाइल खोलें और इंस्टॉल पूरा करने के लिए सिर्फ़ अपने ब्राउज़र को इंस्टॉल की अनुमति दें।</p>
+        </article>
+        <article class="card">
+          <div class="icon">3️⃣</div>
+          <h3 data-en="Turn On Offline Shield" data-hi="ऑफ़लाइन शील्ड चालू करें">ऑफ़लाइन शील्ड चालू करें</h3>
+          <p data-en="Open Satarkly, choose Hindi or English, and enable Live Shield &amp; Floating Popup alerts."
+             data-hi="Satarkly खोलें, हिंदी या अंग्रेज़ी चुनें और Live Shield व Floating Popup अलर्ट चालू कर दें।">Satarkly खोलें, हिंदी या अंग्रेज़ी चुनें और Live Shield व Floating Popup अलर्ट चालू कर दें।</p>
+        </article>
+      </div>
+      <div style="text-align:center; margin-top:20px;">
+        <a class="btn btn-primary" href="https://github.com/shab98446-tech/satarkly/releases/latest/download/Satarkly.apk" data-en="⬇ Download Satarkly.apk Now" data-hi="⬇ अभी Satarkly.apk डाउनलोड करें">⬇ अभी Satarkly.apk डाउनलोड करें</a>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">अक्सर पूछे जाने वाले सवाल</h2>
+      <p class="section-sub" data-en="Clear, honest answers about how Satarkly works." data-hi="Satarkly कैसे काम करता है, इसके सीधे जवाब।">Satarkly कैसे काम करता है, इसके सीधे जवाब।</p>
+      <div class="faq-item">
+        <h4 data-en="Does Satarkly upload my SMS, WhatsApp chats, or screenshots?" data-hi="क्या Satarkly मेरे SMS, WhatsApp चैट या स्क्रीनशॉट सर्वर पर भेजता है?">क्या Satarkly मेरे SMS, WhatsApp चैट या स्क्रीनशॉट सर्वर पर भेजता है?</h4>
+        <p data-en="No. All message, call, and QR screenshot scanning runs 100% locally on your Android device. Community scam radar lookup only reads public approved threat indicators."
+           data-hi="नहीं। मैसेज, कॉल और QR स्क्रीनशॉट की सारी स्कैनिंग 100% आपके फ़ोन पर ऑफ़लाइन होती है। आपका निजी डेटा कहीं बाहर नहीं भेजा जाता।">
+          नहीं। मैसेज, कॉल और QR स्क्रीनशॉट की सारी स्कैनिंग 100% आपके फ़ोन पर ऑफ़लाइन होती है। आपका निजी डेटा कहीं बाहर नहीं भेजा जाता।
+        </p>
+      </div>
+      <div class="faq-item">
+        <h4 data-en="Is Satarkly an official government app?" data-hi="क्या Satarkly कोई सरकारी ऐप है?">क्या Satarkly कोई सरकारी ऐप है?</h4>
+        <p data-en="No. Satarkly is an independent privacy-first cyber awareness tool built to help users spot threats early and quickly open official portals like 1930, cybercrime.gov.in, and Chakshu."
+           data-hi="नहीं। Satarkly एक स्वतंत्र प्राइवेसी-फ़र्स्ट सुरक्षा टूल है जो संदिग्ध ठगी को जल्दी पकड़ने और आधिकारिक सरकारी पोर्टल (1930 / Chakshu) तक आसानी से पहुँचने में मदद करता है।">
+          नहीं। Satarkly एक स्वतंत्र प्राइवेसी-फ़र्स्ट सुरक्षा टूल है जो संदिग्ध ठगी को जल्दी पकड़ने और आधिकारिक सरकारी पोर्टल (1930 / Chakshu) तक आसानी से पहुँचने में मदद करता है।
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 <strong>Satarkly</strong> — Smart Scam &amp; UPI Shield (India)</p>
+      <p style="margin-top:6px;"><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    let currentLang = "hi";
+    function toggleLang() {
+      currentLang = currentLang === "hi" ? "en" : "hi";
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll("[data-hi][data-en]").forEach(el => {
+        el.textContent = el.getAttribute("data-" + currentLang);
+      });
+    }
+  </script>
+</body>
+</html>

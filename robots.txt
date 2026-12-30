@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shab98446-tech.github.io/satarkly/sitemap.xml
